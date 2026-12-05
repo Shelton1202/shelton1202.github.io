@@ -3,305 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Xintong Wang — master's student at Kanazawa University, supervised by Prof. Ruidong Li, researching deep learning, large language models, and time-series forecasting.">
     <title>Xintong Wang - Portfolio</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css?v=20261118-pub2">
+    <link rel="stylesheet" href="style.css?v=20261205-service">
 </head>
 <body>
-
-    <div class="container lang-switch-container">
-        <button onclick="setLang('en')" id="btn-en" class="lang-btn active">English</button> / 
-        <button onclick="setLang('ja')" id="btn-ja" class="lang-btn">日本語</button>
+    <div class="container lang-switch-container" role="group" aria-label="Language">
+        <button type="button" onclick="setLang('en')" id="btn-en" class="lang-btn active" aria-pressed="true">English</button> /
+        <button type="button" onclick="setLang('ja')" id="btn-ja" class="lang-btn" aria-pressed="false">日本語</button>
     </div>
 
-    <div class="container header-section">
-        
-        <div class="profile-col">
-            <div class="profile-header">
-                <div class="avatar-wrapper">
-                    <img src="images/head.jpg?v=20260413" alt="Xintong Wang" class="avatar" width="220" height="220" decoding="async" fetchpriority="high">
-                </div>
-                <div class="profile-text">
-                    <h1>
-                        <span class="lang-en">Xintong Wang</span>
-                        <span class="lang-ja">汪　新桐 (オウ　シンドウ)</span>
-                    </h1>
-                    <p class="role">
-                        <span class="lang-en">M.S. Student at Kanazawa University</span>
-                        <span class="lang-ja">金沢大学 大学院 自然科学研究科 修士2年</span>
-                    </p>
-                    <p class="role">
-                        <a href="http://www.li-nlab.org/?page_id=800" target="_blank" style="color:#555; text-decoration:underline;">
-                            NVIDIA-ICNL Joint Laboratory
-                        </a>
-                    </p>
-                    <p class="email">Email: a2276623357 [at] gmail [dot] com</p>
-                    
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/xintong-wang-796617225/" target="_blank">[LinkedIn]</a> 
-                        <a href="https://www.kaggle.com/wangxintong111" target="_blank">[Kaggle]</a> 
-                        <a href="https://github.com/Shelton1202" target="_blank">[GitHub]</a>
-                    </div>
-                </div>
+    <main class="container">
+        <header class="profile-header">
+            <div class="avatar-wrapper">
+                <img src="images/head.jpg?v=20260413" alt="Xintong Wang" class="avatar" width="220" height="220" decoding="async" fetchpriority="high">
             </div>
-            
-            <div class="bio-text">
-                <h3>
-                    <span class="lang-en">Brief Bio</span>
-                    <span class="lang-ja">自己紹介</span>
-                </h3>
-                
-                <div class="lang-en">
-                    <p>I am currently a second-year Master's student at Kanazawa University (Japan), majoring in Electronic Information and Communication. I am a member of the <a href="http://www.li-nlab.org/?page_id=800" target="_blank">NVIDIA-ICNL Joint Laboratory</a>.</p>
-                    <p>My research interests center on Deep Learning and Large Language Models (LLMs), specifically for time-series forecasting, spatio-temporal modeling, and multi-modal analysis.</p>
-                </div>
-
-                <div class="lang-ja">
-                    <p>現在、金沢大学大学院 自然科学研究科 電子情報通信学専攻の修士2年です。<a href="http://www.li-nlab.org/?page_id=800" target="_blank">NVIDIA-ICNL Joint Laboratory</a> に所属しています。</p>
-                    <p>主な研究興味は、深層学習および大規模言語モデル (LLM) を用いた、時系列予測・時空間モデリング・マルチモーダル分析です。</p>
-                </div>
-            </div>
-
-            <div class="bio-experience linkedin-card">
-                <div class="linkedin-card-head">
-                    <h3>
-                        <span class="lang-en">Experience</span>
-                        <span class="lang-ja">Experience</span>
-                    </h3>
-                </div>
-
-                <div class="linkedin-exp-scroll">
-                    <article class="linkedin-exp-item">
-                        <img src="images/brain.jpeg" alt="Brain Technologies logo" class="linkedin-logo" width="44" height="44">
-                        <div class="linkedin-exp-main">
-                            <h4>QA Engineer</h4>
-                            <p class="linkedin-company">Brain Technologies, Inc. · Part-time</p>
-                            <p class="linkedin-meta">Feb 2026 - Present · 8 mos</p>
-                            <p class="linkedin-meta">San Mateo, California, United States · Remote</p>
-                            <p class="linkedin-desc">
-                                <span class="lang-en">Development, DevOps and QA Testing for AI Agents on Natural AI Phone.</span>
-                                <span class="lang-ja">Natural AI Phone 向けAIエージェントの開発、DevOps、QAテスト。</span>
-                            </p>
-                            <p class="linkedin-skill">
-                                <span class="lang-en">Quality Assurance and Large Language Model Operations (LLMOps)</span>
-                                <span class="lang-ja">品質保証および大規模言語モデル運用（LLMOps）</span>
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="linkedin-exp-item">
-                        <img src="images/ca.jpeg" alt="CyberAgent logo" class="linkedin-logo" width="44" height="44">
-                        <div class="linkedin-exp-main">
-                            <h4>Data Scientist</h4>
-                            <p class="linkedin-company">CyberAgent, Inc. · Part-time</p>
-                            <p class="linkedin-meta">
-                                <span class="lang-en">Jun. 01, 2026 - Sep. 01, 2026 · 3 mos</span>
-                                <span class="lang-ja">2026年6月1日 - 2026年9月1日 · 3か月</span>
-                            </p>
-                            <p class="linkedin-meta">Shibuya-ku, Tokyo, Japan · Hybrid</p>
-                            <p class="linkedin-desc">
-                                <span class="lang-en">Worked on data engineering, data analysis, and A/B testing.</span>
-                                <span class="lang-ja">データエンジニアリング、データ分析、A/Bテストに従事。</span>
-                            </p>
-                            <p class="linkedin-skill">
-                                <span class="lang-en">Data Science and Machine Learning</span>
-                                <span class="lang-ja">データサイエンスおよび機械学習</span>
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="linkedin-exp-item">
-                        <img src="images/hitachi.jpeg" alt="Hitachi logo" class="linkedin-logo" width="44" height="44">
-                        <div class="linkedin-exp-main">
-                            <h4>Research And Development Intern</h4>
-                            <p class="linkedin-company">Hitachi · Internship</p>
-                            <p class="linkedin-meta">Jan 2026 · 1 mo</p>
-                            <p class="linkedin-meta">Kokubunji, Tokyo, Japan · On-site</p>
-                            <p class="linkedin-desc">
-                                <span class="lang-en">Research and Development of Communication Quality Prediction using ML and DL Models.</span>
-                                <span class="lang-ja">ML・DLモデルを用いた通信品質予測に関する研究開発。</span>
-                            </p>
-                            <p class="linkedin-skill">Research and Development (R&amp;D), Machine Learning</p>
-                        </div>
-                    </article>
-
-                    <article class="linkedin-exp-item">
-                        <img src="images/hitachi.jpeg" alt="Hitachi logo" class="linkedin-logo" width="44" height="44">
-                        <div class="linkedin-exp-main">
-                            <h4>Research And Development Intern</h4>
-                            <p class="linkedin-company">Hitachi · Internship</p>
-                            <p class="linkedin-meta">Aug 2025 - Sep 2025 · 2 mos</p>
-                            <p class="linkedin-meta">Kokubunji, Tokyo, Japan · On-site</p>
-                            <p class="linkedin-desc">
-                                <span class="lang-en">Research and Development of Multimodal Time-Series Analysis Techniques using LLMs.</span>
-                                <span class="lang-ja">LLMを用いたマルチモーダル時系列分析技術に関する研究開発。</span>
-                            </p>
-                            <p class="linkedin-skill">Research and Development (R&amp;D), Large Language Models (LLM)</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </div>
-
-        <div class="news-col">
-            <h3>
-                <span class="lang-en">News</span>
-                <span class="lang-ja">ニュース</span>
-            </h3>
-            <div class="news-box">
-                <ul>
-                    <li>
-                        <strong>
-                            <span class="lang-en">[Jun. 01, 2026 - Sep. 01, 2026]</span>
-                            <span class="lang-ja">[2026年6月1日 - 2026年9月1日]</span>
-                        </strong>
-                        <span class="lang-en">Worked as a Data Scientist at <span class="tag-small">CyberAgent, Inc.</span>.</span>
-                        <span class="lang-ja"><span class="tag-small">株式会社サイバーエージェント</span> にて、データサイエンティストとして勤務。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Apr. 2, 2026]</strong>
-                        <span class="lang-en">Also started working part-time as a Generative AI Engineer at <span class="tag-small">Brain technologies Inc.</span> (from Apr. 2).</span>
-                        <span class="lang-ja"><span class="tag-small">Brain technologies Inc.</span> にて、アルバイトでAIエンジニアとしても勤務開始 (4/2〜)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Feb. 2026]</strong>
-                        <span class="lang-en">Started part-time work as a QA Engineer at <span class="tag-small">Brain technologies Inc.</span> (from Feb 28).</span>
-                        <span class="lang-ja"><span class="tag-small">Brain technologies Inc.</span> でQAエンジニアとしてアルバイトを開始 (2/28〜)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Jan. 2026]</strong>
-                        <span class="lang-en">R&D Internship at <span class="tag-small">Hitachi</span> (Jan 19 - Jan 30).</span>
-                        <span class="lang-ja"><span class="tag-small">日立製作所</span> 研究開発インターンシップ (1/19-1/30)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Dec. 2025]</strong>
-                        <span class="lang-en">Data Scientist Internship at <span class="tag-small">M3, Inc.</span> (Dec 18 - Dec 19).</span>
-                        <span class="lang-ja"><span class="tag-small">エムスリー (M3)</span> データサイエンティストインターン (12/18-12/19)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Dec. 2025]</strong>
-                        <span class="lang-en">Attended <strong>IEEE GLOBECOM 2025</strong> (Dec 8 - Dec 12).</span>
-                        <span class="lang-ja"><strong>IEEE GLOBECOM 2025</strong> にて発表・聴講 (12/8-12/12)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Dec. 2025]</strong>
-                        <span class="lang-en">DS Internship at <span class="tag-small">Mitsubishi Research Institute</span> (Dec 1 - Dec 5).</span>
-                        <span class="lang-ja"><span class="tag-small">三菱総合研究所</span> DSインターンシップ (12/1-12/5)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Nov. 2025]</strong>
-                        <span class="lang-en">Internship at <span class="tag-small">SBI Shinsei Bank</span> (Nov 27 - Nov 28).</span>
-                        <span class="lang-ja"><span class="tag-small">SBI新生銀行</span> データサイエンティストインターン (11/27-11/28)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Sep. 2025]</strong>
-                        <span class="lang-en">Internship at <span class="tag-small">Ericsson Japan</span> (Sep 24 - Sep 25).</span>
-                        <span class="lang-ja"><span class="tag-small">エリクソン・ジャパン</span> インターンシップ (9/24-9/25)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Aug. 2025]</strong>
-                        <span class="lang-en">Summer R&D Internship at <span class="tag-small">Hitachi</span> (Aug 25 - Sep 5).</span>
-                        <span class="lang-ja"><span class="tag-small">日立製作所</span> 夏季研究開発インターンシップ (8/25-9/5)。</span>
-                    </li>
-
-                    <li>
-                        <strong>[Aug. 2025]</strong>
-                        <span class="lang-en">Paper (<span class="tag-small">DP-LET</span>) accepted to <strong>IEEE GLOBECOM 2025</strong>!</span>
-                        <span class="lang-ja">論文 (<span class="tag-small">DP-LET</span>) が <strong>IEEE GLOBECOM 2025</strong> に採択されました！</span>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-
-    <section class="container pub-section">
-        <h3 class="pub-section-title">
-            <span class="lang-en">Publications</span><span class="lang-ja">論文</span>
-        </h3>
-
-        <article class="pub">
-            <div class="pub-badge-col">
-                <span class="pub-badge badge-ws">AIoT Workshop</span>
-                <span class="pub-year">2026</span>
-            </div>
-            <div class="pub-body">
-                <a href="https://arxiv.org/abs/2611.17680" target="_blank" class="pub-title">Aligned, Conflicting, or Unspecified? A Diagnostic Benchmark for Multimodal Time Series Forecasting</a>
-                <div class="pub-authors"><span class="pub-me">Xintong Wang</span>, Haihan Nan, Ruidong Li</div>
-                <div class="pub-venue">IEEE AIoT 2026 Workshop</div>
-                <p class="pub-tldr">
-                    <span class="lang-en">A real-world diagnostic benchmark of 1,762 text–window pairs (weather, web traffic, finance), labeled by whether the text is aligned with, conflicts with, or does not specify the historical trend.</span>
-                    <span class="lang-ja">気象・Webトラフィック・金融の実データから、テキストが過去のトレンドと一致／矛盾／無関係かでラベル付けした1,762組のテキスト–時系列ペアによる診断ベンチマーク。</span>
+            <div class="profile-text">
+                <h1>
+                    <span class="lang-en">Xintong Wang</span>
+                    <span class="lang-ja" lang="ja">汪　新桐 (オウ　シンドウ)</span>
+                </h1>
+                <p class="role">
+                    <span class="lang-en">M.Eng. Student at Kanazawa University</span>
+                    <span class="lang-ja" lang="ja">金沢大学 大学院 自然科学研究科 修士2年</span>
                 </p>
-                <div class="pub-links">
-                    <a class="pub-btn" href="https://arxiv.org/pdf/2611.17680" target="_blank">PDF</a>
-                    <a class="pub-btn" href="https://arxiv.org/abs/2611.17680" target="_blank">arXiv</a>
-                    <button type="button" class="pub-btn" onclick="toggleBib(this)">BibTeX</button>
-                </div>
-                <div class="pub-bib" hidden>
-                    <button type="button" class="pub-bib-copy" onclick="copyBib(this)">Copy</button>
-<pre>@article{wang2026aligned,
-  title   = {Aligned, Conflicting, or Unspecified? A Diagnostic Benchmark for Multimodal Time Series Forecasting},
-  author  = {Wang, Xintong and Nan, Haihan and Li, Ruidong},
-  journal = {arXiv preprint arXiv:2611.17680},
-  year    = {2026}
-}</pre>
-                </div>
-                <a class="pub-fig" href="images/aiot2026.png" target="_blank">
-                    <img src="images/aiot2026.png" alt="Overview of the aligned / conflicting / unspecified benchmark" loading="lazy">
-                </a>
-            </div>
-        </article>
-
-        <article class="pub">
-            <div class="pub-badge-col">
-                <span class="pub-badge badge-conf">GLOBECOM</span>
-                <span class="pub-year">2025</span>
-            </div>
-            <div class="pub-body">
-                <a href="https://doi.org/10.1109/GLOBECOM59602.2025.11432477" target="_blank" class="pub-title">DP-LET: An Efficient Spatio-Temporal Network Traffic Prediction Framework</a>
-                <div class="pub-authors"><span class="pub-me">Xintong Wang</span>, Haihan Nan, Ruidong Li, Huaming Wu</div>
-                <div class="pub-venue">IEEE Global Communications Conference (GLOBECOM), 2025</div>
-                <p class="pub-tldr">
-                    <span class="lang-en">Proposed an efficient spatio-temporal network traffic forecasting framework.</span>
-                    <span class="lang-ja">効率的な時空間ネットワークトラフィック予測フレームワークを提案。</span>
+                <p class="role">
+                    <a href="http://www.li-nlab.org/" target="_blank" rel="noopener noreferrer">
+                        <span class="lang-en">Intelligent Computation and Network Laboratory</span>
+                        <span class="lang-ja" lang="ja">情報ネットワーク研究室</span>
+                    </a>
                 </p>
-                <div class="pub-links">
-                    <a class="pub-btn" href="https://arxiv.org/pdf/2504.03792" target="_blank">PDF</a>
-                    <a class="pub-btn" href="https://arxiv.org/abs/2504.03792" target="_blank">arXiv</a>
-                    <a class="pub-btn" href="https://doi.org/10.1109/GLOBECOM59602.2025.11432477" target="_blank">DOI</a>
-                    <a class="pub-btn" href="pdf/globecom2025_v2.pdf" target="_blank">Slides</a>
-                    <button type="button" class="pub-btn" onclick="toggleBib(this)">BibTeX</button>
+                <p class="email">Email: a2276623357 [at] gmail [dot] com</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/xintong-wang-796617225/" target="_blank" rel="noopener noreferrer">[LinkedIn]</a>
+                    <a href="https://www.kaggle.com/wangxintong111" target="_blank" rel="noopener noreferrer">[Kaggle]</a>
+                    <a href="https://github.com/Shelton1202" target="_blank" rel="noopener noreferrer">[GitHub]</a>
                 </div>
-                <div class="pub-bib" hidden>
-                    <button type="button" class="pub-bib-copy" onclick="copyBib(this)">Copy</button>
-<pre>@inproceedings{wang2025dplet,
-  title     = {DP-LET: An Efficient Spatio-Temporal Network Traffic Prediction Framework},
-  author    = {Wang, Xintong and Nan, Haihan and Li, Ruidong and Wu, Huaming},
-  booktitle = {IEEE Global Communications Conference (GLOBECOM)},
-  year      = {2025},
-  doi       = {10.1109/GLOBECOM59602.2025.11432477}
-}</pre>
-                </div>
-                <a class="pub-fig" href="images/dp-let.png" target="_blank">
-                    <img src="images/dp-let.png" alt="DP-LET framework overview" loading="lazy">
-                </a>
             </div>
-        </article>
-    </section>
+        </header>
 
-    <script src="script.js?v=20261118"></script>
+        <section class="content-section" aria-labelledby="about-title">
+            <h2 id="about-title">
+                <span class="lang-en">About me</span>
+                <span class="lang-ja" lang="ja">自己紹介</span>
+            </h2>
+            <div class="lang-en">
+                <p>I am a second-year master’s student in Information and Communication Engineering at Kanazawa University, Japan, supervised by Prof. <a href="https://sites.google.com/site/liruidong/home" target="_blank" rel="noopener noreferrer">Ruidong Li</a>. At the <a href="http://www.li-nlab.org/" target="_blank" rel="noopener noreferrer">Intelligent Computation and Network Laboratory</a>, I study deep learning and large language models for time-series forecasting, spatio-temporal modeling, and multimodal analysis.</p>
+                <p>Previously, I received my Bachelor of Engineering in Information and Communication Engineering from Kanazawa University, where I studied from April 2021 to March 2025. I entered the Master of Engineering program at the same university in April 2025 and expect to graduate in March 2027.</p>
+                <p>Alongside my studies, I work part-time as a QA Engineer at <a href="https://brain.ai/" target="_blank" rel="noopener noreferrer">Brain Technologies</a>, developing and testing AI agents for Natural AI Phone. I have also interned at <a href="https://www.hitachi.co.jp/rd/" target="_blank" rel="noopener noreferrer">Hitachi Central Research Laboratory</a>, <a href="https://www.cyberagent.co.jp/" target="_blank" rel="noopener noreferrer">CyberAgent</a>, and <a href="https://www.mri.co.jp/" target="_blank" rel="noopener noreferrer">Mitsubishi Research Institute</a>, among others.</p>
+            </div>
+            <div class="lang-ja" lang="ja">
+                <p>金沢大学大学院自然科学研究科電子情報通信学専攻の修士課程2年で、<a href="https://sites.google.com/site/liruidong/home" target="_blank" rel="noopener noreferrer">Ruidong Li</a> 教授の指導を受けています。<a href="http://www.li-nlab.org/" target="_blank" rel="noopener noreferrer">情報ネットワーク研究室</a>に所属し、深層学習や大規模言語モデルを用いた時系列予測、時空間モデリング、マルチモーダル分析に取り組んでいます。</p>
+                <p>2021年4月から2025年3月まで金沢大学で情報通信工学を学び、学士（工学）を取得しました。2025年4月に同大学の修士課程に進学し、2027年3月に修了予定です。</p>
+                <p>学業と並行して、<a href="https://brain.ai/" target="_blank" rel="noopener noreferrer">Brain Technologies</a> で QA エンジニアとしてアルバイトをしており、Natural AI Phone 向け AI エージェントの開発・テストに携わっています。また、<a href="https://www.hitachi.co.jp/rd/" target="_blank" rel="noopener noreferrer">日立製作所中央研究所</a>、<a href="https://www.cyberagent.co.jp/" target="_blank" rel="noopener noreferrer">サイバーエージェント</a>、<a href="https://www.mri.co.jp/" target="_blank" rel="noopener noreferrer">三菱総合研究所</a>などでインターンシップを経験しました。</p>
+            </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="publications-title">
+            <h2 id="publications-title">
+                <span class="lang-en">Publications (Peer-reviewed)</span>
+                <span class="lang-ja" lang="ja">査読付き論文</span>
+            </h2>
+            <ol class="publication-list">
+                <li class="publication-entry">
+                    <strong>Xintong Wang</strong>, Haihan Nan, and Ruidong Li,
+                    &ldquo;<a href="https://arxiv.org/pdf/2611.17680" target="_blank" rel="noopener noreferrer">Aligned, Conflicting, or Unspecified? A Diagnostic Benchmark for Multimodal Time Series Forecasting</a>,&rdquo;
+                    in <em>Proceedings of the IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT)</em>, 2026.
+                </li>
+                <li class="publication-entry">
+                    <strong>Xintong Wang</strong>, Haihan Nan, Ruidong Li, and Huaming Wu,
+                    &ldquo;<a href="https://arxiv.org/pdf/2504.03792" target="_blank" rel="noopener noreferrer">DP-LET: An Efficient Spatio-Temporal Network Traffic Prediction Framework</a>,&rdquo;
+                    in <em>Proceedings of the IEEE Global Communications Conference (GLOBECOM)</em>, 2025.
+                </li>
+            </ol>
+        </section>
+
+        <section class="content-section awards-section" aria-labelledby="awards-title">
+            <h2 id="awards-title">
+                <span class="lang-en">Awards</span>
+                <span class="lang-ja" lang="ja">受賞・奨学金</span>
+            </h2>
+            <ul class="awards-list">
+                <li>
+                    <span class="lang-en"><strong>Kaggle Bronze Medal</strong> — 434th place in <a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3" target="_blank" rel="noopener noreferrer">ARC Prize 2026 - ARC-AGI-3</a>.</span>
+                    <span class="lang-ja" lang="ja"><strong>Kaggle 銅メダル</strong> — <a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3" target="_blank" rel="noopener noreferrer">ARC Prize 2026 - ARC-AGI-3</a>、434位。</span>
+                </li>
+                <li>
+                    <span class="lang-en"><strong>MEXT Honors Scholarship</strong>, April 2021 – April 2022.</span>
+                    <span class="lang-ja" lang="ja"><strong>文部科学省外国人留学生学習奨励費（MEXT Honors Scholarship）</strong>、2021年4月～2022年4月。</span>
+                </li>
+            </ul>
+        </section>
+        <section class="content-section" aria-labelledby="service-title">
+            <h2 id="service-title">
+                <span class="lang-en">Academic Service</span>
+                <span class="lang-ja" lang="ja">学術活動</span>
+            </h2>
+            <ul class="service-list">
+                <li>
+                    <span class="lang-en"><strong>Reviewer</strong>, <a href="https://ieee-jsas.org/" target="_blank" rel="noopener noreferrer">IEEE Journal of Selected Areas in Sensors</a>, 2026.</span>
+                    <span class="lang-ja" lang="ja"><strong>査読者</strong>、<a href="https://ieee-jsas.org/" target="_blank" rel="noopener noreferrer">IEEE Journal of Selected Areas in Sensors</a>、2026年。</span>
+                </li>
+                <li>
+                    <span class="lang-en"><strong>Student Volunteer</strong>, <a href="https://www.ieee-aiot.org/2026/" target="_blank" rel="noopener noreferrer">IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT)</a>, 2026.</span>
+                    <span class="lang-ja" lang="ja"><strong>学生ボランティア</strong>、<a href="https://www.ieee-aiot.org/2026/" target="_blank" rel="noopener noreferrer">IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT)</a>、2026年。</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js?v=20261205"></script>
 </body>
 </html>
