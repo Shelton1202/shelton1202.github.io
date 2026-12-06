@@ -5,36 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Xintong Wang — master's student at Kanazawa University, supervised by Prof. Ruidong Li, researching deep learning, large language models, and time-series forecasting.">
     <title data-en="Xintong Wang (汪 新桐) | Homepage" data-ja="汪 新桐 | ホームページ">Xintong Wang (汪 新桐) | Homepage</title>
-    <link rel="stylesheet" href="style.css?v=20261205-service">
+    <meta name="theme-color" content="#faf9f5">
+    <link rel="canonical" href="https://xintongwang.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://xintongwang.github.io/">
+    <meta property="og:title" content="Xintong Wang (汪 新桐) | Homepage">
+    <meta property="og:image" content="https://xintongwang.github.io/images/head.jpg">
+    <script>
+        // Before first paint: enable motion styles and restore the saved language without a flash.
+        (function () {
+            var root = document.documentElement;
+            root.classList.add('js');
+            try {
+                var saved = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang');
+                if (saved === 'en' || saved === 'ja') root.lang = saved;
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css?v=20261206-warm">
 </head>
 <body>
-    <div class="container lang-switch-container" role="group" aria-label="Language">
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <div class="container lang-switch-container intro" style="--i:0" role="group" aria-label="Language">
         <button type="button" onclick="setLang('en')" id="btn-en" class="lang-btn active" aria-pressed="true">English</button> /
         <button type="button" onclick="setLang('ja')" id="btn-ja" class="lang-btn" aria-pressed="false">日本語</button>
     </div>
 
     <main class="container">
         <header class="profile-header">
-            <div class="avatar-wrapper">
+            <div class="avatar-wrapper intro" style="--i:1">
                 <img src="images/head.jpg?v=20260413" alt="Xintong Wang" class="avatar" width="220" height="220" decoding="async" fetchpriority="high">
             </div>
             <div class="profile-text">
-                <h1>
+                <h1 class="intro" style="--i:2">
                     <span class="lang-en">Xintong Wang</span>
                     <span class="lang-ja" lang="ja">汪　新桐 (オウ　シンドウ)</span>
                 </h1>
-                <p class="role">
+                <p class="role intro" style="--i:3">
                     <span class="lang-en">M.Eng. Student at Kanazawa University</span>
                     <span class="lang-ja" lang="ja">金沢大学 大学院 自然科学研究科 修士2年</span>
                 </p>
-                <p class="role">
+                <p class="role intro" style="--i:3">
                     <a href="http://www.li-nlab.org/" target="_blank" rel="noopener noreferrer">
                         <span class="lang-en">Intelligent Computation and Network Laboratory</span>
                         <span class="lang-ja" lang="ja">情報ネットワーク研究室</span>
                     </a>
                 </p>
-                <p class="email">Email: a2276623357 [at] gmail [dot] com</p>
-                <div class="social-links">
+                <p class="email intro" style="--i:4">Email: a2276623357 [at] gmail [dot] com</p>
+                <div class="social-links intro" style="--i:5">
                     <a href="https://www.linkedin.com/in/xintong-wang-796617225/" target="_blank" rel="noopener noreferrer">[LinkedIn]</a>
                     <a href="https://www.kaggle.com/wangxintong111" target="_blank" rel="noopener noreferrer">[Kaggle]</a>
                     <a href="https://github.com/Shelton1202" target="_blank" rel="noopener noreferrer">[GitHub]</a>
@@ -42,7 +61,7 @@
             </div>
         </header>
 
-        <section class="content-section" aria-labelledby="about-title">
+        <section data-reveal class="content-section" aria-labelledby="about-title">
             <h2 id="about-title">
                 <span class="lang-en">About me</span>
                 <span class="lang-ja" lang="ja">自己紹介</span>
@@ -59,18 +78,18 @@
             </div>
         </section>
 
-        <section class="content-section" aria-labelledby="publications-title">
+        <section data-reveal class="content-section" aria-labelledby="publications-title">
             <h2 id="publications-title">
                 <span class="lang-en">Publications (Peer-reviewed)</span>
                 <span class="lang-ja" lang="ja">査読付き論文</span>
             </h2>
             <ol class="publication-list">
-                <li class="publication-entry">
+                <li class="publication-entry" data-reveal>
                     <strong>Xintong Wang</strong>, Haihan Nan, and Ruidong Li,
                     &ldquo;<a href="https://arxiv.org/pdf/2611.17680" target="_blank" rel="noopener noreferrer">Aligned, Conflicting, or Unspecified? A Diagnostic Benchmark for Multimodal Time Series Forecasting</a>,&rdquo;
                     in <em>Proceedings of the IEEE Annual Congress on Artificial Intelligence of Things (AIoT)</em>, 2026.
                 </li>
-                <li class="publication-entry">
+                <li class="publication-entry" data-reveal>
                     <strong>Xintong Wang</strong>, Haihan Nan, Ruidong Li, and Huaming Wu,
                     &ldquo;<a href="https://arxiv.org/pdf/2504.03792" target="_blank" rel="noopener noreferrer">DP-LET: An Efficient Spatio-Temporal Network Traffic Prediction Framework</a>,&rdquo;
                     in <em>Proceedings of the IEEE Global Communications Conference (GLOBECOM)</em>, 2025.
@@ -78,7 +97,7 @@
             </ol>
         </section>
 
-        <section class="content-section awards-section" aria-labelledby="awards-title">
+        <section data-reveal class="content-section awards-section" aria-labelledby="awards-title">
             <h2 id="awards-title">
                 <span class="lang-en">Awards</span>
                 <span class="lang-ja" lang="ja">受賞・奨学金</span>
@@ -94,7 +113,7 @@
                 </li>
             </ul>
         </section>
-        <section class="content-section" aria-labelledby="service-title">
+        <section data-reveal class="content-section" aria-labelledby="service-title">
             <h2 id="service-title">
                 <span class="lang-en">Academic Service</span>
                 <span class="lang-ja" lang="ja">学術活動</span>
@@ -112,6 +131,10 @@
         </section>
     </main>
 
-    <script src="script.js?v=20261205-title"></script>
+    <button type="button" class="to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <script src="script.js?v=20261206-motion"></script>
 </body>
 </html>
