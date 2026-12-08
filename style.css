@@ -136,6 +136,17 @@ html[lang="ja"] .lang-ja { display: revert; }
     overflow-wrap: anywhere;
 }
 .publication-entry em { font-style: italic; }
+.pub-tags { white-space: nowrap; }
+.pub-tag {
+    display: inline-block;
+    padding: 3px 5px;
+    border: 1px solid #dcc3b6;
+    border-radius: 4px;
+    font-size: 11px;
+    line-height: 1;
+    color: #b4532f;
+    vertical-align: 1px;
+}
 .content-section .publication-entry:last-child, .awards-list li:last-child, .service-list li:last-child { margin-bottom: 0; }
 .awards-list li, .service-list li {
     padding-left: 4px;
